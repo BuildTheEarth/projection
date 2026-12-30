@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bte-projection"
+dynamic = ["version"]
+description = "Multilanguage implementation of the BuildTheEarth projection"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "BuildTheEarth" }]
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: GIS",
+    "Typing :: Typed",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BuildTheEarth/projection"
+Repository = "https://github.com/BuildTheEarth/projection"
+
+[tool.hatch.version]
+path = "src/bte_projection/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bte_projection"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

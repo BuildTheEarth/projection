@@ -20,6 +20,8 @@ This repository contains the conversion code in the following languages:
 | Language   | Folder        | 
 | ---------- | ------------- | 
 | Java       | `java/`       |
+| TypeScript | `typescript/` |
+| Python     | `python/`     |
 
 ## Contribute
 To contribute, read [the specification](core-spec/SPECIFICATION.md) and create a pull request when you have finished implementing the new language.
